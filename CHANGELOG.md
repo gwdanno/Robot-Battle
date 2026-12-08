@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5
+- Scout base attack increased from 15 to 23; fixed four-tile range and one hit per attack action.
+- Striker attacks twice per attack action at 70% of equipped attack, rounded up; defense applies per hit. Stops on target destruction.
+- Workshop and combat log expose hit counts and per-hit damage.
+- Bulwark and manual turn controls unchanged.
+
 ## v0.4
 - Octagonal 9×7 arena with red vertical, blue horizontal and purple diagonal borders.
 - Filled purple intersections, alternating tile shading and subtle offset lines.
