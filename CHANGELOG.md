@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9
+- Default 1v1 duel mode with selectable opponent; FFA retained.
+- Striker range capped at two tiles.
+- Scout reevaluates logic for two action slots, at most one non-movement action; second movement capped at two tiles.
+- Scout proximity retreat condition and default priority; retreat stops at four-tile range. Automatic skirmish removed; evasion retained.
+- Bulwark unchanged; 2v2 deferred.
+
 ## v0.8
 - Chassis-specific default logic for player and AI; load defaults button and reset logic on chassis change.
 - Existing saved configuration retained until defaults are loaded or chassis changes.
