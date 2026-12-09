@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8
+- Chassis-specific default logic for player and AI; load defaults button and reset logic on chassis change.
+- Existing saved configuration retained until defaults are loaded or chassis changes.
+- Opening detected + Attack now targets an enemy with an opening.
+- No stat, equipment or movement changes.
+
 ## v0.7
 - Scout base HP 85 and defense 3.
 - Scout independently evades each incoming hit with 20% probability; evasion is logged.
