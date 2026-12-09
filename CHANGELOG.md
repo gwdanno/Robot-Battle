@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6
+- Striker per-hit multiplier increased to 85% (rounded up).
+- Bulwark base defense reduced to 6.
+- Welding arm restores 12 HP for all chassis, with minimum two rounds between uses; unavailable repairs fall through to subsequent logic rules.
+- Scout, targeting, arena and other combat rules unchanged.
+
 ## v0.5
 - Scout base attack increased from 15 to 23; fixed four-tile range and one hit per attack action.
 - Striker attacks twice per attack action at 70% of equipped attack, rounded up; defense applies per hit. Stops on target destruction.
