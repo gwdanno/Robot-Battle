@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.7
+- Scout base HP 85 and defense 3.
+- Scout independently evades each incoming hit with 20% probability; evasion is logged.
+- After an attack action Scout automatically retreats one legal tile if it increases minimum distance from surviving enemies.
+- Striker and Bulwark stats and abilities unchanged.
+
 ## v0.6
 - Striker per-hit multiplier increased to 85% (rounded up).
 - Bulwark base defense reduced to 6.
